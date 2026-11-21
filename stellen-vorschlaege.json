@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "cloud-doctolib-hrbp-x-f-m",
+    "title": "HRBP (x/f/m)",
+    "company": "Doctolib",
+    "location": "Nantes",
+    "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/hrbp-nantes-122065",
+    "priority": "Mittel",
+    "status": "Interessant",
+    "foundAt": "2026-11-21",
+    "nextStep": "Anzeige pruefen",
+    "notes": "Cloud-Vorschlag: nur etablierte grosse Arbeitgeber; Norddeutschland inklusive Niedersachsen und Ostwestfalen wird priorisiert. Wikidata bestaetigt ein Unternehmen mit mindestens 1000 Mitarbeitenden mit ca. 1800 Mitarbeitenden."
+  },
+  {
+    "id": "cloud-doctolib-field-sales-fr-account-executive-lyon-x-f-m",
+    "title": "[Field Sales - FR ] Account Executive Lyon (x/f/m)",
+    "company": "Doctolib",
+    "location": "Lyon",
+    "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/field-sales-fr-account-executive-lyon-386348",
+    "priority": "Mittel",
+    "status": "Interessant",
+    "foundAt": "2026-11-21",
+    "nextStep": "Anzeige pruefen",
+    "notes": "Cloud-Vorschlag: nur etablierte grosse Arbeitgeber; Norddeutschland inklusive Niedersachsen und Ostwestfalen wird priorisiert. Wikidata bestaetigt ein Unternehmen mit mindestens 1000 Mitarbeitenden mit ca. 1800 Mitarbeitenden."
+  },
+  {
+    "id": "cloud-doctolib-staff-ai-engineer-agent-evaluation-platform-x-f-m",
+    "title": "Staff AI Engineer - Agent Evaluation Platform (x/f/m)",
+    "company": "Doctolib",
+    "location": "Paris",
+    "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/staff-ai-engineer-agent-evaluation-platform-levallois-perret-333679",
+    "priority": "Mittel",
+    "status": "Interessant",
+    "foundAt": "2026-11-21",
+    "nextStep": "Anzeige pruefen",
+    "notes": "Cloud-Vorschlag: nur etablierte grosse Arbeitgeber; Norddeutschland inklusive Niedersachsen und Ostwestfalen wird priorisiert. Wikidata bestaetigt ein Unternehmen mit mindestens 1000 Mitarbeitenden mit ca. 1800 Mitarbeitenden."
+  },
+  {
+    "id": "cloud-doctolib-principal-ai-engineer-x-f-m",
+    "title": "Principal AI Engineer (x/f/m)",
+    "company": "Doctolib",
+    "location": "Berlin",
+    "url": "https://www.arbeitnow.com/jobs/companies/doctolib/principal-ai-engineer-berlin-439680",
+    "priority": "Mittel",
+    "status": "Interessant",
+    "foundAt": "2026-11-21",
+    "nextStep": "Anzeige pruefen",
+    "notes": "Cloud-Vorschlag: nur etablierte grosse Arbeitgeber; Norddeutschland inklusive Niedersachsen und Ostwestfalen wird priorisiert. Wikidata bestaetigt ein Unternehmen mit mindestens 1000 Mitarbeitenden mit ca. 1800 Mitarbeitenden."
+  }
+]
