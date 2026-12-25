@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "cloud-adesso-netherlands-medior-ai-engineer",
+    "title": "Medior AI Engineer",
+    "company": "adesso Netherlands",
+    "location": "Utrecht, Utrecht, Nederland",
+    "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/medior-ai-engineer-utrecht-267516",
+    "priority": "Hoch",
+    "status": "Interessant",
+    "foundAt": "2026-12-25",
+    "nextStep": "Anzeige pruefen",
+    "notes": "Cloud-Vorschlag: nur etablierte grosse Arbeitgeber; Norddeutschland inklusive Niedersachsen und Ostwestfalen wird priorisiert. Etablierter Arbeitgeber aus Kuratliste; keine sichere Wikidata-Mitarbeiterzahl gefunden."
+  },
+  {
+    "id": "cloud-adesso-netherlands-senior-ai-engineer",
+    "title": "Senior AI Engineer",
+    "company": "adesso Netherlands",
+    "location": "Utrecht, Utrecht, Nederland",
+    "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/senior-ai-engineer-utrecht-313300",
+    "priority": "Mittel",
+    "status": "Interessant",
+    "foundAt": "2026-12-25",
+    "nextStep": "Anzeige pruefen",
+    "notes": "Cloud-Vorschlag: nur etablierte grosse Arbeitgeber; Norddeutschland inklusive Niedersachsen und Ostwestfalen wird priorisiert. Etablierter Arbeitgeber aus Kuratliste; keine sichere Wikidata-Mitarbeiterzahl gefunden."
+  }
+]
